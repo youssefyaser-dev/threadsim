@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Threadsim</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo">THREAD<b>SIM</b></div><button id="theme" aria-label="Toggle theme">◐</button></header>
+<main><div class="stage"><canvas id="cv" width="800" height="500"></canvas></div>
+<div class="bar"><button id="mk-cloth" class="on">Cloth</button><button id="mk-rope">Ropes</button><button id="reset">Reset</button>
+<label>Gravity <input id="g" type="range" min="0" max="1800" value="900"></label><label>Stiffness <input id="it" type="range" min="2" max="20" value="8"></label>
+<span class="tip">Drag to pull. Hold Shift and drag to cut.</span></div></main>
+<script type="module" src="app.js"></script></body></html>

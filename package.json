@@ -1,0 +1,1 @@
+{ "name": "threadsim", "version": "1.0.0", "description": "Cloth and rope physics in the browser: Verlet integration with distance constraints, drag to pull, shift-drag to cut.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8803" }, "license": "MIT" }
